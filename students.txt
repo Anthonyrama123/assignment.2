@@ -1,0 +1,5 @@
+101,Ebit,BSIT,79
+102,Rama,BSCS,82
+103,Anthony,BSIT,95
+104,Mercado,BSCS,85
+105,Assignment2,BSIT,91
